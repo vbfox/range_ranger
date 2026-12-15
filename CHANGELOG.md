@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.5](https://github.com/vbfox/range_ranger/compare/v0.1.4...v0.1.5) - 2026-12-15
+
+### Other
+
+- Merge pull request #20 from vbfox/dependabot/github_actions/release-plz/action-0.5.149
+- Bump dtolnay/rust-toolchain
+- Bump release-plz/action from 0.5.148 to 0.5.149
+- Bump release-plz/action from 0.5.145 to 0.5.148
+- Pin dtolnay/rust-toolchain to master with explicit inputs
+- Bump release-plz/action from 0.5.138 to 0.5.145
+- Better badges in readme
+
 ## [0.1.4](https://github.com/vbfox/range_ranger/compare/v0.1.3...v0.1.4) - 2026-09-18
 
 ### Other
